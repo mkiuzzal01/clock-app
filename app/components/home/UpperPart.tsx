@@ -20,8 +20,31 @@ export default function UpperPart() {
 const styles = StyleSheet.create({
   container: {
     padding: 20,
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    justifyContent: 'space-between',
+  },
 
-  );
-}
+  quoteContainer: {
+    flex: 1,
+    paddingRight: 15,
+  },
 
-const styles = {};
+  quote: {
+    fontSize: 20,
+    lineHeight: 26,
+    color: '#ffff',
+  },
+
+  author: {
+    marginTop: 10,
+    fontSize: 18,
+    fontWeight: '800',
+    color: '#ffff',
+  },
+
+  refreshIcon: {
+    width: 36,
+    height: 36,
+  },
+});
