@@ -14,8 +14,18 @@ export default function ExpendedView({ isExpended }: ExpendedViewProps) {
       <RowView label="DAY OF THE WEEK" value="5" />
       <RowView label="DAY OF THE NUMBER" value="42" />
     </View>
-
-  );
+  )
 }
 
-const styles = {};
+const styles = StyleSheet.create({
+  container: {
+    width: '100%',
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+    alignItems: 'flex-start',
+    padding: 10,
+    backgroundColor: '#fff',
+    opacity: 0.8,
+  },
+
+});
