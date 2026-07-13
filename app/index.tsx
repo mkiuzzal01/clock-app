@@ -23,8 +23,28 @@ export default function Page() {
         source={require('../assets/light-bg.png')}
         style={styles.container}
         resizeMode="cover"
-
-  return null;
+      >
+        <View style={styles.section}>
+          {
+            !isExpended && <UpperPart />
+          }
+          <LowerPart isExpended={isExpended} onPress={() => setIsExpended(!isExpended)} />
+          {
+            isExpended && <ExpendedView />
+          }
+        </View>
+      </ImageBackground>
+    </SafeAreaView>
+  );
 }
 
-const styles = {};
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+  },
+
+  section: {
+    flex: 1,
+    justifyContent: 'space-between',
+  },
+});
