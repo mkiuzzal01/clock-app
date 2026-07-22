@@ -25,7 +25,50 @@ export default function UpperPart({ navigation }: { navigation: any }) {
         </View>
       </View>
 
+      <Image source={require('@/assets/refresh.png')} style={styles.refreshIcon} />
+    </View>
   );
 }
 
-const styles = {};
+const styles = StyleSheet.create({
+  container: {
+    padding: 20,
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    justifyContent: 'space-between',
+  },
+
+  quoteContainer: {
+    flex: 1,
+    paddingRight: 15,
+  },
+
+  quote: {
+    fontSize: 20,
+    lineHeight: 26,
+    color: '#ffff',
+  },
+
+  authorContainer: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+  },
+  author: {
+    marginTop: 10,
+    fontSize: 18,
+    fontWeight: '800',
+    color: '#ffff',
+  },
+
+  refreshIcon: {
+    width: 36,
+    height: 36,
+  },
+  linkText: {
+    marginTop: 10,
+    fontSize: 18,
+    fontWeight: '800',
+    color: '#ffff',
+  },
+});
