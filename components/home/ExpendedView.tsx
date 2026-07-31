@@ -13,7 +13,15 @@ export default function ExpendedView() {
   )
 }
 
-  );
-}
+const styles = StyleSheet.create({
+  container: {
+    width: '100%',
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+    alignItems: 'flex-start',
+    padding: 10,
+    backgroundColor: '#fff',
+    opacity: 0.8,
+  },
 
-const styles = {};
+});
