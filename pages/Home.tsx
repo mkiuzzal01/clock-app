@@ -16,6 +16,15 @@ export default function Home({ navigation }: { navigation: any }) {
       >
         <View style={styles.section}>
           {!isExpended && <UpperPart navigation={navigation} />}
-
+          <LowerPart isExpended={isExpended} onPress={() => setIsExpended(!isExpended)} />
+          {isExpended && <ExpendedView />}
+        </View>
+      </ImageBackground>
+    </View>
   );
 }
+
+const styles = StyleSheet.create({
+  container: { flex: 1 },
+  section: { flex: 1, justifyContent: 'space-between' },
+});
