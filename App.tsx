@@ -28,8 +28,30 @@ export default function Page() {
 
         {/* <Stack.Navigator initialRouteName="Home" screenOptions={{
           headerStyle:{
+            backgroundColor:"orange"
+          }
+         }}>
+          <Stack.Screen name="Home" component={Home} />
+          <Stack.Screen name="About" component={About} />
+        </Stack.Navigator> */}
 
-      </Stack.Navigator>
-    </NavigationContainer>
+        {/* <Tab.Navigator>
+          <Tab.Screen name="Home" component={Home} />
+          <Tab.Screen name="Profile" component={Profile} />
+        </Tab.Navigator> */}
+
+        <drawer.Navigator>
+          <drawer.Screen name="Home" component={Home} />
+          <drawer.Screen name="Profile" component={Profile} />
+        </drawer.Navigator>
+
+      </NavigationContainer>
+    </SafeAreaView>
   );
 }
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+  },
+});
