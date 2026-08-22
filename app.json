@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "react-nav-demo",
-    "slug": "react-nav-demo",
+    "name": "clock-app",
+    "slug": "clock-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
